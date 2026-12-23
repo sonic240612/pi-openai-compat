@@ -1,0 +1,41 @@
+{
+  "name": "pi-openai-compat",
+  "version": "0.4.0",
+  "description": "Adds an openai-compat login provider to connect any OpenAI-compatible API endpoint (e.g. http://127.0.0.1:8000/v1) with automatic model and thinking-level detection.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-extension",
+    "openai",
+    "openai-compat",
+    "openai-compatible",
+    "local-llm",
+    "vllm",
+    "ollama",
+    "lm-studio",
+    "login"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/index.ts"
+    ]
+  },
+  "files": [
+    "extensions",
+    "README.md",
+    "README.ko.md",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "engines": {
+    "node": ">=22.19.0"
+  }
+}
